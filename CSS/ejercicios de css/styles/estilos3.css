@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero {
+    width: 100vw;
+    height: 100vh;
+    background-color: #1a1a2e;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+}
+
+.titulo-principal {
+    font-size: 5vw;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.subtitulo {
+    font-size: 1.2rem;
+    font-weight: 300;
+    color: #a0a0b2;
+    margin-bottom: 2rem;
+}
+
+.boton-action {
+    font-size: 1rem;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: #e94560;
+    color: white;
+    border: none;
+}

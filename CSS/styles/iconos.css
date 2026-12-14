@@ -1,0 +1,9 @@
+i.bxl-facebook-square {
+    color: blue;
+    transition: 0.2s all;
+}
+
+i.bxl-facebook-square:hover {
+    color: red;
+    font-size: 2em;
+}

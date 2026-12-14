@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio de Modelo de Caja y Posicionamiento</title>
+  <link rel="stylesheet" href="../styles/estilos4.css">
+</head>
+<body>
+
+  <!-- 1. Navegación Fija -->
+  <nav id="barra-fija">
+    <h2>Mi Panel de Control</h2>
+  </nav>
+
+  <!-- 2. Contenedor Principal de Tarjetas -->
+  <main class="contenedor-tarjetas">
+
+    <article class="tarjeta" id="tarjeta-1">
+      <h3>Tarjeta 1: Comportamiento Box Sizing</h3>
+      <div class="caja-demo content-box">
+        <p>Caja con <code>content-box</code>. Este texto demuestra cómo los bordes y el relleno expanden el tamaño total de la caja en el navegador.</p>
+      </div>
+      <div class="caja-demo border-box">
+        <p>Caja con <code>border-box</code>. Su ancho se mantiene exacto independientemente del relleno interno o borde.</p>
+      </div>
+    </article>
+
+    <article class="tarjeta" id="tarjeta-2">
+      <h3>Tarjeta 2: Desbordamiento de Contenido</h3>
+      <div class="caja-overflow">
+        <p>Este es un texto excesivamente largo diseñado para probar el uso de la propiedad <code>overflow</code>. Cuando el contenido supera la altura y el ancho máximo asignados a esta caja, debe permitir leerse correctamente mediante barras de desplazamiento automáticas sin alterar el resto de la maquetación del sitio web.</p>
+      </div>
+    </article>
+
+    <article class="tarjeta" id="tarjeta-oculta">
+      <h3>Tarjeta 3: Ocultación (Visibility vs Display)</h3>
+      <p class="mensaje oculto-visibility">Este mensaje usa <code>visibility: hidden</code>.</p>
+      <p class="mensaje oculto-display">Este mensaje usa <code>display: none</code>.</p>
+      <p class="mensaje visible">Este mensaje es visible y muestra cómo interactúa con el espacio reservado por los otros mensajes.</p>
+    </article>
+
+  </main>
+
+</body>
+</html>

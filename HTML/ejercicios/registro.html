@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de un nuevo usuario</title>
+
+    <style>
+        input, textarea{
+            display: block;
+        }
+
+        input[type="radio"], input[type="checkbox"]{
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+    <h1>Registro de un nuevo usuario</h1>
+
+    <form name="registro-usuario" method="POST" data-netlify="true">
+        <fieldset>
+            <legend>Datos personales</legend>
+
+            <label for="Nombre">Nombre</label>
+            <input id="Nombre" type="text" minlength="3" required>
+    
+            <label for="Password">Contraseña</label>
+            <input id="Password" type="password" minlength="8" required>
+    
+            <label for="Edad">Edad</label>
+            <input id="Edad" type="number" min="18" max="99" required>
+    
+            <label for="Nacimiento">Fecha de nacimiento</label>
+            <input id="Nacimiento" type="date">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferencia de notificación</legend>
+            
+            <label for="Email">Email</label>
+            <input name="Mensaje" type="radio">
+    
+            <label for="sms">SMS</label>
+            <input name="Mensaje" type="radio">
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Acepto los términos y condiciones</legend>
+
+            <label for="Aceptar">Acepto los términos y condiciones</label>
+            <input type="checkbox" required>
+        </fieldset>
+
+        <label for="Comentarios">Comentarios</label>
+        <textarea name="Comentarios" id="Comentarios" cols="30" rows="4"></textarea>
+
+        <input type="reset" value="Limpiar campos">
+        <input type="submit" value="Crear cuenta">
+    </form>
+</body>
+</html>

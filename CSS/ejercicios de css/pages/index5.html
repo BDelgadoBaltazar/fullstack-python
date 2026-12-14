@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio de Posicionamiento y Selectores Avanzados</title>
+  <link rel="stylesheet" href="../styles/estilos5.css">
+</head>
+<body>
+
+  <!-- Barra Fija -->
+  <header class="navbar">
+    <h2>SocialApp</h2>
+  </header>
+
+  <div class="layout-principal">
+
+    <!-- Menú Lateral Sticky -->
+    <aside class="sidebar">
+      <h3>Filtros</h3>
+      <ul class="lista-filtros">
+        <li class="item-filtro activo"><a href="#">Más recientes</a></li>
+        <li class="item-filtro"><a href="#">Populares</a></li>
+      </ul>
+    </aside>
+
+    <!-- Content / Feed -->
+    <main class="feed">
+
+      <!-- Tarjeta 1 -->
+      <article class="post destacado">
+        <span class="badge">NUEVO</span>
+        <h2>Título de la Publicación 1</h2>
+        <p class="bajada">Esta es la bajada del primer posteo destacada.</p>
+        <p>Texto completo con detalles adicionales de la publicación.</p>
+        <p>Otro párrafo dentro de la misma publicación.</p>
+      </article>
+
+      <!-- Tarjeta 2 -->
+      <article class="post">
+        <h2>Título de la Publicación 2</h2>
+        <p class="bajada">Bajada del segundo posteo.</p>
+        <p>Texto complementario sobre el tema principal.</p>
+        <button class="btn primary">Me gusta</button>
+        <button class="btn">Compartir</button>
+      </article>
+
+    </main>
+
+  </div>
+
+</body>
+</html>

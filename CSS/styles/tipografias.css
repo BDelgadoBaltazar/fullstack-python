@@ -1,0 +1,20 @@
+@font-face {
+  font-family: saintBartogenia;
+  src: url(../src/fonts/saint_bartogenia/SaintBartogenia_PERSONAL_USE_ONLY.otf);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+article {
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+}
+
+section {
+    font-family: saintBartogenia, serif;
+}
