@@ -1,0 +1,8 @@
+{
+    "productos": [
+        { "id": 1, "nombre": "Monitor 24 pulgadas", "categoria": "monitores", "precio": 180000 },
+        { "id": 2, "nombre": "Teclado mecanico", "categoria": "perifericos", "precio": 65000 },
+        { "id": 3, "nombre": "Mouse inalambrico", "categoria": "perifericos", "precio": 25000 },
+        { "id": 4, "nombre": "Auriculares gamer", "categoria": "audio", "precio": 48000 }
+    ]
+}
